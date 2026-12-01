@@ -200,13 +200,6 @@ scale = Vector2(0.18243274, 0.26680276)
 position = Vector2(-150.88817, 14.751612)
 shape = SubResource("RectangleShape2D_aotxc")
 
-[node name="ColorRect" type="ColorRect" parent="MazeWall10/CollisionShape2D" unique_id=221010668]
-offset_left = -150.0
-offset_top = -15.000008
-offset_right = 150.0
-offset_bottom = 14.999992
-color = Color(1, 0.08235294, 1, 1)
-
 [node name="MazeWall11" type="StaticBody2D" parent="." unique_id=492227076]
 position = Vector2(439.56552, 364.86487)
 rotation = 1.5240024
@@ -215,13 +208,6 @@ scale = Vector2(0.31969106, -0.29663903)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall11" unique_id=1594825]
 position = Vector2(-150.88817, 14.751612)
 shape = SubResource("RectangleShape2D_aotxc")
-
-[node name="ColorRect" type="ColorRect" parent="MazeWall11/CollisionShape2D" unique_id=1165019538]
-offset_left = -150.0
-offset_top = -15.000008
-offset_right = 150.0
-offset_bottom = 14.999992
-color = Color(1, 0.08235294, 1, 1)
 
 [node name="MazeWall12" type="StaticBody2D" parent="." unique_id=1782918342]
 position = Vector2(436.6154, 279.24326)
