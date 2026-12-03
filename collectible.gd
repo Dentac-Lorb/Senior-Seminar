@@ -12,6 +12,6 @@ func _on_body_entered(body: Node2D) -> void:
 		return
 	collected = true
 	$CollisionShape2D.set_deferred("disabled", true)
-	get_tree().call_group("hud", "add_score", 1)
+	get_tree().call_group("hud", "add_score", value)
 	queue_free()
 	
