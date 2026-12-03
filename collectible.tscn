@@ -17,5 +17,3 @@ offset_top = -15.0
 offset_right = 15.0
 offset_bottom = 15.0
 color = Color(0.23786032, 0.30735672, 1, 1)
-
-[connection signal="body_entered" from="." to="." method="_on_body_entered"]
