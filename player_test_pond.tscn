@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://b0vyp5s4tlqs" path="res://shader_door.gd" id="10_cf1eo"]
 [ext_resource type="Script" uid="uid://df36sxrwip16j" path="res://light_button.gd" id="11_01pkn"]
 [ext_resource type="Script" uid="uid://cig143q2bmdlh" path="res://logic_gate.gd" id="11_cf1eo"]
+[ext_resource type="Script" uid="uid://cfva73taxqlsj" path="res://coin.gd" id="14_pqwaa"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_drpss"]
 
@@ -143,3 +144,40 @@ script = ExtResource("11_cf1eo")
 sources = [NodePath("../ButtonTrigger"), NodePath("../ButtonTrigger2")]
 gate = "AND"
 metadata/_custom_type_script = "uid://cig143q2bmdlh"
+
+[node name="Coin" type="ColorRect" parent="." unique_id=1879930072]
+offset_left = -149.0
+offset_top = 240.0
+offset_right = -109.0
+offset_bottom = 280.0
+script = ExtResource("14_pqwaa")
+metadata/_custom_type_script = "uid://cfva73taxqlsj"
+
+[node name="Coin2" type="ColorRect" parent="." unique_id=952276800]
+offset_left = -227.0
+offset_top = 241.0
+offset_right = -187.0
+offset_bottom = 281.0
+script = ExtResource("14_pqwaa")
+type = 1
+metadata/_custom_type_script = "uid://cfva73taxqlsj"
+
+[node name="Coin3" type="ColorRect" parent="." unique_id=1347271043]
+light_mask = 0
+offset_left = -328.0
+offset_top = 242.0
+offset_right = -288.0
+offset_bottom = 282.0
+script = ExtResource("14_pqwaa")
+type = 2
+metadata/_custom_type_script = "uid://cfva73taxqlsj"
+
+[node name="Coin4" type="ColorRect" parent="." unique_id=1632925000]
+light_mask = 0
+offset_left = -417.0
+offset_top = 244.0
+offset_right = -377.0
+offset_bottom = 284.0
+script = ExtResource("14_pqwaa")
+type = 3
+metadata/_custom_type_script = "uid://cfva73taxqlsj"
