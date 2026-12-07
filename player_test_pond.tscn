@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://df36sxrwip16j" path="res://light_button.gd" id="11_01pkn"]
 [ext_resource type="Script" uid="uid://cig143q2bmdlh" path="res://logic_gate.gd" id="11_cf1eo"]
 [ext_resource type="Script" uid="uid://cfva73taxqlsj" path="res://coin.gd" id="14_pqwaa"]
+[ext_resource type="Script" uid="uid://brjhinqby8t54" path="res://portal_sprite.gd" id="15_crsgr"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_drpss"]
 
@@ -181,3 +182,12 @@ offset_bottom = 284.0
 script = ExtResource("14_pqwaa")
 type = 3
 metadata/_custom_type_script = "uid://cfva73taxqlsj"
+
+[node name="Portal" type="ColorRect" parent="." unique_id=1040445958]
+offset_left = 493.0
+offset_top = -90.0
+offset_right = 641.0
+offset_bottom = 58.0
+script = ExtResource("15_crsgr")
+next_level = "uid://cii4koqmjkwj6"
+metadata/_custom_type_script = "uid://brjhinqby8t54"
