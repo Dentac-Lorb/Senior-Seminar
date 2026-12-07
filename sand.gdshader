@@ -11,9 +11,9 @@ void vertex() {
 
 void fragment() {
 	vec4 noiseSamp1 = texture(noiseTexture, (FRAGCOORD.xy + offset) / 500.0);
-	vec4 noiseSamp2 = texture(noiseTexture, (FRAGCOORD.yx + offset) / 500.0);
+	vec4 noiseSamp2 = texture(noiseTexture, ((FRAGCOORD.xy + offset) / 500.0).yx);
 	vec2 distortion = vec2(noiseSamp1.r - .5, noiseSamp2.r - .5) * 1.0;
-	vec4 samp1 = texture(sandTexture, ((FRAGCOORD.xy + offset) / 400.0) + distortion);
+	vec4 samp1 = texture(sandTexture, ((FRAGCOORD.xy + offset) / 500.0) + distortion);
 	COLOR = samp1 * tint;
 	
 	vec4 noiseSamp3 = texture(noiseTexture, (FRAGCOORD.xy + offset) / 500.0);
