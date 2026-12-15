@@ -52,11 +52,11 @@ position = Vector2(426.0229, -134.2702)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall1" unique_id=1804155754]
 shape = SubResource("RectangleShape2D_kya5u")
 
-[node name="ColorRect" type="ColorRect" parent="MazeWall1" unique_id=625188179]
+[node name="ColorRect" type="TextureRect" parent="MazeWall1" unique_id=444873161]
 z_index = 5
-offset_left = -263.3618
+offset_left = -263.36176
 offset_top = -2.1080751
-offset_right = 236.63821
+offset_right = 236.63824
 offset_bottom = 17.891926
 metadata/_edit_use_anchors_ = true
 
