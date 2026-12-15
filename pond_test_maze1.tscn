@@ -38,7 +38,7 @@ position = Vector2(0, -1.945946)
 [node name="Portal" type="Area2D" parent="." unique_id=713692157]
 position = Vector2(416.27237, 22.161804)
 script = ExtResource("2_8jhq4")
-next_level = "uid://cula4o7t3usdl"
+next_level = "uid://cicsihrk0nub"
 
 [node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1105765905]
 z_index = 5
