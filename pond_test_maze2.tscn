@@ -17,19 +17,25 @@ size = Vector2(500, 20)
 size = Vector2(60, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_778ib"]
-size = Vector2(60, 20)
+size = Vector2(300, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ad5ml"]
+size = Vector2(310, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mdlds"]
-size = Vector2(40, 20)
+size = Vector2(50, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fwtec"]
-size = Vector2(80, 20)
+size = Vector2(210, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f7ic1"]
-size = Vector2(140, 20)
+size = Vector2(200, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g3xs3"]
-size = Vector2(190, 20)
+size = Vector2(160, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0878l"]
+size = Vector2(90, 20)
 
 [node name="Node2D" type="Node2D" unique_id=112159527]
 position = Vector2(3, 9)
@@ -40,7 +46,7 @@ metadata/_edit_vertical_guides_ = [-196.0]
 position = Vector2(-430, -850)
 
 [node name="Portal" type="Area2D" parent="." unique_id=713692157]
-position = Vector2(100, -620)
+position = Vector2(140, -550)
 script = ExtResource("2_kya5u")
 next_level = "uid://cula4o7t3usdl"
 
@@ -51,7 +57,7 @@ scale = Vector2(0.3, 0.3)
 texture = ExtResource("3_0878l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=2027592878]
-position = Vector2(8.17048, 11.891899)
+position = Vector2(-0.36174068, 0.27026367)
 shape = SubResource("RectangleShape2D_j6vxw")
 
 [node name="MazeWall1" type="StaticBody2D" parent="." unique_id=657331449]
@@ -92,14 +98,14 @@ shape = SubResource("RectangleShape2D_arhcb")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall3" unique_id=254497800]
 z_index = 5
-offset_left = -30.0
-offset_top = -10.0
-offset_right = 30.0
-offset_bottom = 10.0
+offset_left = -30.162182
+offset_top = -11.222458
+offset_right = 29.837818
+offset_bottom = 8.777542
 
 [node name="MazeWall4" type="StaticBody2D" parent="." unique_id=1008231656]
 z_index = 5
-position = Vector2(-155, -540)
+position = Vector2(-320, -580)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall4" unique_id=1159941367]
@@ -108,30 +114,29 @@ shape = SubResource("RectangleShape2D_778ib")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall4" unique_id=1855127293]
 z_index = 5
-offset_left = -30.0
+offset_left = -150.0
 offset_top = -10.0
-offset_right = 30.0
+offset_right = 150.0
 offset_bottom = 10.0
 
 [node name="MazeWall5" type="StaticBody2D" parent="." unique_id=123587376]
 z_index = 5
-position = Vector2(125, -740)
+position = Vector2(180, -775)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall5" unique_id=466380856]
-position = Vector2(2.918919, -0.98336816)
-shape = SubResource("RectangleShape2D_mdlds")
+shape = SubResource("RectangleShape2D_ad5ml")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall5" unique_id=1602843074]
 z_index = 5
-offset_left = -40.0
-offset_top = -10.0
-offset_right = 40.0
-offset_bottom = 10.0
+offset_left = -152.24327
+offset_top = -9.79002
+offset_right = 157.75673
+offset_bottom = 10.20998
 
 [node name="MazeWall6" type="StaticBody2D" parent="." unique_id=830357170]
 z_index = 5
-position = Vector2(125, -530)
+position = Vector2(180, -455)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall6" unique_id=2014871439]
@@ -139,14 +144,14 @@ shape = SubResource("RectangleShape2D_mdlds")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall6" unique_id=1713693083]
 z_index = 5
-offset_left = -20.0
+offset_left = -25.0
 offset_top = -10.0
-offset_right = 20.0
+offset_right = 25.0
 offset_bottom = 10.0
 
 [node name="MazeWall7" type="StaticBody2D" parent="." unique_id=135024960]
 z_index = 5
-position = Vector2(-65, -660)
+position = Vector2(-170, -825)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall7" unique_id=1432102262]
@@ -154,35 +159,65 @@ shape = SubResource("RectangleShape2D_fwtec")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall7" unique_id=1519876189]
 z_index = 5
-offset_left = -40.0
-offset_top = -10.0
-offset_right = 40.0
-offset_bottom = 10.0
+offset_left = -105.162125
+offset_top = -9.711003
+offset_right = 104.837875
+offset_bottom = 10.288997
 
 [node name="MazeWall8" type="StaticBody2D" parent="." unique_id=1554797898]
 z_index = 5
-position = Vector2(5, -620)
+position = Vector2(-60, -720)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall8" unique_id=614624502]
 shape = SubResource("RectangleShape2D_f7ic1")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall8" unique_id=1043885297]
 z_index = 5
-offset_left = -70.0
-offset_top = -10.0
-offset_right = 70.0
-offset_bottom = 10.0
+offset_left = -110.122665
+offset_top = -10.702709
+offset_right = 109.877335
+offset_bottom = 9.297291
 
 [node name="MazeWall9" type="StaticBody2D" parent="." unique_id=1343476195]
 z_index = 5
-position = Vector2(30, -700)
+position = Vector2(50, -640)
+rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall9" unique_id=438742925]
 shape = SubResource("RectangleShape2D_g3xs3")
 
 [node name="ColorRect" type="ColorRect" parent="MazeWall9" unique_id=1810944179]
 z_index = 5
-offset_left = -95.0
+offset_left = -80.0
 offset_top = -10.0
-offset_right = 95.0
+offset_right = 80.0
 offset_bottom = 10.0
+
+[node name="MazeWall10" type="StaticBody2D" parent="." unique_id=1042530930]
+z_index = 5
+position = Vector2(-220, -560)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall10" unique_id=285035807]
+shape = SubResource("RectangleShape2D_f7ic1")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall10" unique_id=1884044788]
+z_index = 5
+offset_left = -99.6757
+offset_top = -9.559243
+offset_right = 100.3243
+offset_bottom = 10.440757
+
+[node name="MazeWall11" type="StaticBody2D" parent="." unique_id=2100711126]
+z_index = 5
+position = Vector2(-30, -475)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall11" unique_id=737795952]
+shape = SubResource("RectangleShape2D_0878l")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall11" unique_id=1086194263]
+z_index = 5
+offset_left = -44.567554
+offset_top = -8.365902
+offset_right = 45.432446
+offset_bottom = 11.634098
