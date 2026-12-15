@@ -10,6 +10,8 @@ var wave_timer = 0.0
 var go_to_pos: Vector2 = Vector2.ZERO
 var look: float = 0.0
 var mouse_down: bool = false
+@onready var camera_target_pos = camera.position
+@onready var camera_from_pos = camera.position
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -22,7 +24,13 @@ func _process(delta: float) -> void:
 	#material.set_shader_parameter("pos1", position)
 	#material.set_shader_parameter("pos2", get_parent().get_child(1).position)
 	#material.set_shader_parameter("pos2", get_parent().get_child(2).position)
-	pass
+	if camera.position == camera_target_pos:
+		return
+	var camera_move = (camera_target_pos - camera_from_pos) * delta
+	if (camera_target_pos - camera.position).length() < camera_move.length():
+		camera.position = camera_target_pos
+		return
+	camera.position += camera_move
 	
 	
 func _input(event: InputEvent) -> void:
@@ -31,7 +39,8 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_released(&"click"):
 		mouse_down = false
 	if event.is_action_released("recenter_camera"):
-		camera.position = position
+		camera_target_pos = position
+		camera_from_pos = camera.position
 		#camera.offset = position
 		
 		
