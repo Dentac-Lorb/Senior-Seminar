@@ -29,15 +29,14 @@ size = Vector2(140, 20)
 size = Vector2(190, 20)
 
 [node name="Node2D" type="Node2D" unique_id=112159527]
-position = Vector2(3, 9)
 scale = Vector2(1.0169133, 1.0277778)
 metadata/_edit_vertical_guides_ = [-196.0]
 
 [node name="Player" parent="." unique_id=612815997 instance=ExtResource("1_n7km0")]
-position = Vector2(-320, -800)
+position = Vector2(0, -1.945946)
 
 [node name="Portal" type="Area2D" parent="." unique_id=713692157]
-position = Vector2(100, -620)
+position = Vector2(416.27237, 22.161804)
 script = ExtResource("2_8jhq4")
 next_level = "uid://cula4o7t3usdl"
 
@@ -53,7 +52,7 @@ shape = SubResource("RectangleShape2D_j6vxw")
 
 [node name="MazeWall1" type="StaticBody2D" parent="." unique_id=657331449]
 z_index = 5
-position = Vector2(-15, -780.324)
+position = Vector2(301.27237, -138.16217)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall1" unique_id=1804155754]
 position = Vector2(0, -5.938556e-05)
@@ -65,10 +64,11 @@ offset_left = -127.837845
 offset_top = -12.648715
 offset_right = 152.16216
 offset_bottom = 7.351285
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall2" type="StaticBody2D" parent="." unique_id=1220867496]
 z_index = 5
-position = Vector2(-15, -508.865)
+position = Vector2(301.27237, 133.29681)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall2" unique_id=338578123]
 shape = SubResource("RectangleShape2D_uv1t4")
@@ -79,10 +79,11 @@ offset_left = -137.67152
 offset_top = -9.729736
 offset_right = 142.32848
 offset_bottom = 10.270264
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall3" type="StaticBody2D" parent="." unique_id=1980173545]
 z_index = 5
-position = Vector2(-155, -750)
+position = Vector2(161.27237, -107.838196)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall3" unique_id=636144458]
@@ -94,10 +95,11 @@ offset_left = -30.0
 offset_top = -10.0
 offset_right = 30.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall4" type="StaticBody2D" parent="." unique_id=1008231656]
 z_index = 5
-position = Vector2(-155, -540)
+position = Vector2(161.27237, 102.161804)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall4" unique_id=1159941367]
@@ -110,10 +112,11 @@ offset_left = -30.0
 offset_top = -10.0
 offset_right = 30.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall5" type="StaticBody2D" parent="." unique_id=123587376]
 z_index = 5
-position = Vector2(125, -740)
+position = Vector2(441.27237, -97.838196)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall5" unique_id=466380856]
@@ -126,10 +129,11 @@ offset_left = -40.0
 offset_top = -10.0
 offset_right = 40.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall6" type="StaticBody2D" parent="." unique_id=830357170]
 z_index = 5
-position = Vector2(125, -530)
+position = Vector2(441.27237, 112.161804)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall6" unique_id=2014871439]
@@ -141,10 +145,11 @@ offset_left = -20.0
 offset_top = -10.0
 offset_right = 20.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall7" type="StaticBody2D" parent="." unique_id=135024960]
 z_index = 5
-position = Vector2(-65, -660)
+position = Vector2(251.27237, -17.838196)
 rotation = 1.5707964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall7" unique_id=1432102262]
@@ -156,10 +161,11 @@ offset_left = -40.0
 offset_top = -10.0
 offset_right = 40.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall8" type="StaticBody2D" parent="." unique_id=1554797898]
 z_index = 5
-position = Vector2(5, -620)
+position = Vector2(321.27237, 22.161804)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall8" unique_id=614624502]
 shape = SubResource("RectangleShape2D_f7ic1")
@@ -170,10 +176,11 @@ offset_left = -70.0
 offset_top = -10.0
 offset_right = 70.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
 
 [node name="MazeWall9" type="StaticBody2D" parent="." unique_id=1343476195]
 z_index = 5
-position = Vector2(30, -700)
+position = Vector2(346.27237, -57.838196)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall9" unique_id=438742925]
 shape = SubResource("RectangleShape2D_g3xs3")
@@ -184,3 +191,4 @@ offset_left = -95.0
 offset_top = -10.0
 offset_right = 95.0
 offset_bottom = 10.0
+metadata/_edit_use_anchors_ = true
