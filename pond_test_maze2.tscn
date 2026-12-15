@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://cicsihrk0nub"]
+
+[ext_resource type="PackedScene" uid="uid://0a2hoavfwmyr" path="res://main_test.tscn" id="1_ad5ml"]
+[ext_resource type="Script" uid="uid://2cx8el2uwk0x" path="res://portal.gd" id="2_kya5u"]
+[ext_resource type="Texture2D" uid="uid://b84pvicoqcjj3" path="res://icon.svg" id="3_0878l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6vxw"]
+size = Vector2(40, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kya5u"]
+size = Vector2(500, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uv1t4"]
+size = Vector2(500, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arhcb"]
+size = Vector2(60, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_778ib"]
+size = Vector2(60, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mdlds"]
+size = Vector2(40, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fwtec"]
+size = Vector2(80, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f7ic1"]
+size = Vector2(140, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g3xs3"]
+size = Vector2(190, 20)
+
+[node name="Node2D" type="Node2D" unique_id=112159527]
+position = Vector2(3, 9)
+scale = Vector2(1.0169133, 1.0277778)
+metadata/_edit_vertical_guides_ = [-196.0]
+
+[node name="Player" parent="." unique_id=612815997 instance=ExtResource("1_ad5ml")]
+position = Vector2(-430, -850)
+
+[node name="Portal" type="Area2D" parent="." unique_id=713692157]
+position = Vector2(100, -620)
+script = ExtResource("2_kya5u")
+next_level = "uid://cula4o7t3usdl"
+
+[node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1105765905]
+z_index = 5
+position = Vector2(2.2702732, 10.918926)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_0878l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=2027592878]
+position = Vector2(8.17048, 11.891899)
+shape = SubResource("RectangleShape2D_j6vxw")
+
+[node name="MazeWall1" type="StaticBody2D" parent="." unique_id=657331449]
+z_index = 5
+position = Vector2(-70, -930)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall1" unique_id=1804155754]
+shape = SubResource("RectangleShape2D_kya5u")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall1" unique_id=625188179]
+z_index = 5
+offset_left = -263.3618
+offset_top = -2.1080751
+offset_right = 236.63821
+offset_bottom = 17.891926
+
+[node name="MazeWall2" type="StaticBody2D" parent="." unique_id=1220867496]
+z_index = 5
+position = Vector2(-70, -430)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall2" unique_id=338578123]
+shape = SubResource("RectangleShape2D_uv1t4")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall2" unique_id=361334770]
+z_index = 5
+offset_left = -250.0
+offset_top = -10.0
+offset_right = 250.0
+offset_bottom = 10.0
+
+[node name="MazeWall3" type="StaticBody2D" parent="." unique_id=1980173545]
+z_index = 5
+position = Vector2(-320, -900)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall3" unique_id=636144458]
+shape = SubResource("RectangleShape2D_arhcb")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall3" unique_id=254497800]
+z_index = 5
+offset_left = -30.0
+offset_top = -10.0
+offset_right = 30.0
+offset_bottom = 10.0
+
+[node name="MazeWall4" type="StaticBody2D" parent="." unique_id=1008231656]
+z_index = 5
+position = Vector2(-155, -540)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall4" unique_id=1159941367]
+position = Vector2(6.558896e-13, 1.50050055e-05)
+shape = SubResource("RectangleShape2D_778ib")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall4" unique_id=1855127293]
+z_index = 5
+offset_left = -30.0
+offset_top = -10.0
+offset_right = 30.0
+offset_bottom = 10.0
+
+[node name="MazeWall5" type="StaticBody2D" parent="." unique_id=123587376]
+z_index = 5
+position = Vector2(125, -740)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall5" unique_id=466380856]
+position = Vector2(2.918919, -0.98336816)
+shape = SubResource("RectangleShape2D_mdlds")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall5" unique_id=1602843074]
+z_index = 5
+offset_left = -40.0
+offset_top = -10.0
+offset_right = 40.0
+offset_bottom = 10.0
+
+[node name="MazeWall6" type="StaticBody2D" parent="." unique_id=830357170]
+z_index = 5
+position = Vector2(125, -530)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall6" unique_id=2014871439]
+shape = SubResource("RectangleShape2D_mdlds")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall6" unique_id=1713693083]
+z_index = 5
+offset_left = -20.0
+offset_top = -10.0
+offset_right = 20.0
+offset_bottom = 10.0
+
+[node name="MazeWall7" type="StaticBody2D" parent="." unique_id=135024960]
+z_index = 5
+position = Vector2(-65, -660)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall7" unique_id=1432102262]
+shape = SubResource("RectangleShape2D_fwtec")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall7" unique_id=1519876189]
+z_index = 5
+offset_left = -40.0
+offset_top = -10.0
+offset_right = 40.0
+offset_bottom = 10.0
+
+[node name="MazeWall8" type="StaticBody2D" parent="." unique_id=1554797898]
+z_index = 5
+position = Vector2(5, -620)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall8" unique_id=614624502]
+shape = SubResource("RectangleShape2D_f7ic1")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall8" unique_id=1043885297]
+z_index = 5
+offset_left = -70.0
+offset_top = -10.0
+offset_right = 70.0
+offset_bottom = 10.0
+
+[node name="MazeWall9" type="StaticBody2D" parent="." unique_id=1343476195]
+z_index = 5
+position = Vector2(30, -700)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall9" unique_id=438742925]
+shape = SubResource("RectangleShape2D_g3xs3")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall9" unique_id=1810944179]
+z_index = 5
+offset_left = -95.0
+offset_top = -10.0
+offset_right = 95.0
+offset_bottom = 10.0

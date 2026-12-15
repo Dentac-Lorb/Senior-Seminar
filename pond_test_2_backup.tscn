@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://d3qp2lcj600ok"]
+
+[ext_resource type="PackedScene" uid="uid://0a2hoavfwmyr" path="res://main_test.tscn" id="1_yj3ye"]
+[ext_resource type="Script" uid="uid://2cx8el2uwk0x" path="res://portal.gd" id="2_lcnuo"]
+[ext_resource type="Texture2D" uid="uid://b84pvicoqcjj3" path="res://icon.svg" id="3_ng2jd"]
+[ext_resource type="PackedScene" uid="uid://bjnsjhoux7l7v" path="res://door.tscn" id="4_b1eqo"]
+[ext_resource type="PackedScene" uid="uid://d0pl6o6womgji" path="res://button_trigger.tscn" id="5_yxbma"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yr2eo"]
+
+[node name="Node2D" type="Node2D" unique_id=958118222]
+
+[node name="Player" parent="." unique_id=612815997 instance=ExtResource("1_yj3ye")]
+
+[node name="Label" type="Label" parent="." unique_id=1168967355]
+offset_left = -120.0
+offset_top = -52.0
+offset_right = 13.0
+offset_bottom = 3.0
+theme_override_font_sizes/font_size = 40
+text = "Level 2"
+
+[node name="Portal" type="Area2D" parent="." unique_id=571767335]
+position = Vector2(124, 86)
+script = ExtResource("2_lcnuo")
+next_level = "uid://b3toec4eytlgr"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=1235205853]
+shape = SubResource("CircleShape2D_yr2eo")
+
+[node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1141423443]
+texture = ExtResource("3_ng2jd")
+
+[node name="Door" parent="." unique_id=761282455 instance=ExtResource("4_b1eqo")]
+position = Vector2(-954, -402)
+
+[node name="ButtonTrigger" parent="." unique_id=333483667 instance=ExtResource("5_yxbma")]
+position = Vector2(-253, -232)

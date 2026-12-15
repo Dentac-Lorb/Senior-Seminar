@@ -35,4 +35,4 @@ texture = ExtResource("3_2osp0")
 position = Vector2(-954, -402)
 
 [node name="ButtonTrigger" parent="." unique_id=333483667 instance=ExtResource("5_857d3")]
-position = Vector2(-253, -232)
+position = Vector2(-251, -227)

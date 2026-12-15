@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://bfd4pkgbw20lw"]
+
+[ext_resource type="PackedScene" uid="uid://0a2hoavfwmyr" path="res://main_test.tscn" id="1_xyogq"]
+[ext_resource type="Script" uid="uid://2cx8el2uwk0x" path="res://portal.gd" id="2_8376n"]
+[ext_resource type="Texture2D" uid="uid://b84pvicoqcjj3" path="res://icon.svg" id="3_q0522"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j6vxw"]
+size = Vector2(100, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arhcb"]
+size = Vector2(160, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uv1t4"]
+size = Vector2(120, 20)
+
+[node name="Node2D" type="Node2D" unique_id=112159527]
+position = Vector2(0, 3.0000002)
+scale = Vector2(1.0169133, 1.0277778)
+metadata/_edit_vertical_guides_ = [-196.0]
+
+[node name="Player" parent="." unique_id=612815997 instance=ExtResource("1_xyogq")]
+position = Vector2(370, -670)
+
+[node name="Portal" type="Area2D" parent="." unique_id=713692157]
+position = Vector2(470.0499, -549.72974)
+script = ExtResource("2_8376n")
+next_level = "uid://cula4o7t3usdl"
+
+[node name="Sprite2D" type="Sprite2D" parent="Portal" unique_id=1105765905]
+z_index = 5
+position = Vector2(0, -2.3197484e-07)
+texture = ExtResource("3_q0522")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=2027592878]
+position = Vector2(1.9667361, 0.972973)
+shape = SubResource("RectangleShape2D_j6vxw")
+
+[node name="MazeWall1" type="StaticBody2D" parent="." unique_id=657331449]
+z_index = 5
+position = Vector2(432.68192, -609.0811)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall1" unique_id=1804155754]
+position = Vector2(1.5010407, -2.9729598)
+shape = SubResource("RectangleShape2D_arhcb")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall1" unique_id=625188179]
+z_index = 5
+offset_left = -100.0
+offset_top = -10.0
+offset_right = 100.0
+offset_bottom = 10.0
+
+[node name="MazeWall2" type="StaticBody2D" parent="." unique_id=1220867496]
+z_index = 5
+position = Vector2(530.03534, -549.72974)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall2" unique_id=338578123]
+shape = SubResource("RectangleShape2D_uv1t4")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall2" unique_id=361334770]
+z_index = 5
+offset_left = -60.0
+offset_top = -10.0
+offset_right = 60.0
+offset_bottom = 10.0
+
+[node name="MazeWall3" type="StaticBody2D" parent="." unique_id=1980173545]
+z_index = 5
+position = Vector2(451.3659, -490.37836)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MazeWall3" unique_id=636144458]
+shape = SubResource("RectangleShape2D_arhcb")
+
+[node name="ColorRect" type="ColorRect" parent="MazeWall3" unique_id=254497800]
+z_index = 5
+offset_left = -75.71934
+offset_top = -6.8108473
+offset_right = 84.28066
+offset_bottom = 13.189153
